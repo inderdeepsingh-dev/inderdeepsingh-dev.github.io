@@ -1,12 +1,79 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Il mio sito</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Inderdeep Singh</title>
+<meta name="description" content="Sito personale di Inderdeep Singh, studente di Informatica all'Università di Bologna.">
+<meta name="author" content="Inderdeep Singh">
+<meta name="theme-color" content="#061426">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function(){var r=document.documentElement;try{var h=true;
+if(h&&!sessionStorage.getItem('introSeen')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('intro-on');}catch(e){}})();
+</script>
 </head>
 <body>
-  <h1>Ciao! Il mio sito è in costruzione 🚧</h1>
-  <p>Studente di Informatica all'Università di Bologna.</p>
+<div class="intro" aria-hidden="true"><canvas></canvas><button class="intro__skip" type="button" tabindex="-1"><span lang="it">salta</span><span lang="en">skip</span></button></div>
+<a class="skip-link" href="#contenuto"><span lang="it">Vai al contenuto</span><span lang="en">Skip to content</span></a>
+<div class="seabed" aria-hidden="true"><svg viewBox="0 0 900 500" fill="none"><path d="M0 330C140 280 230 380 380 330S640 250 900 320V500H0Z" fill="#0b2a4a"/><path d="M0 410C170 360 300 450 470 400S740 350 900 400V500H0Z" fill="#134a7c" opacity=".6"/></svg></div>
+<header class="liquid-nav">
+  <div class="liquid-nav__glass"></div><svg class="liquid-nav__edge" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M90 0C99 90 82 170 90 250S99 420 90 500 81 670 90 750 99 920 90 1000"/></svg>
+  <a class="brand" href="index.html"><span class="brand__name">Inderdeep<br>Singh</span><span class="brand__tag">Blog of my life</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="nav-toggle__bars"></span></button>
+  <div class="nav-panel" id="menu">
+    <nav aria-label="Navigazione principale"><ul class="nav-list"><li><a href="index.html" aria-current="page"><span class="nav-num" aria-hidden="true">1</span><span lang="it">Home</span><span lang="en">Home</span></a></li><li><a href="storia.html"><span class="nav-num" aria-hidden="true">2</span><span lang="it">La mia storia</span><span lang="en">My story</span></a></li><li><a href="universita.html"><span class="nav-num" aria-hidden="true">3</span><span lang="it">Università</span><span lang="en">University</span></a></li><li><a href="progetti.html"><span class="nav-num" aria-hidden="true">4</span><span lang="it">Progetti</span><span lang="en">Projects</span></a></li><li><a href="contatti.html"><span class="nav-num" aria-hidden="true">5</span><span lang="it">Contatti</span><span lang="en">Contact</span></a></li></ul></nav>
+    <div class="nav-foot">
+      <div class="lang-switch" role="group" aria-label="Lingua / Language"><button type="button" data-lang="it" aria-pressed="true">IT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <div class="nav-social"><a href="https://www.instagram.com/singh_inderdeep0904/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm5-3.2a1.1 1.1 0 1 1-1.1 1.1A1.1 1.1 0 0 1 17 6.3Z"/></svg></a><a href="mailto:inderdeep.singh@studio.unibo.it" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.6-8-5.6ZM5.5 7 12 11.5 18.5 7h-13Z"/></svg></a></div>
+    </div>
+  </div>
+</header>
+<main id="contenuto" tabindex="-1">
+
+<section class="hero">
+  <div>
+    <h1 class="hero__title"><span>Inderdeep</span><span class="surname">Singh</span></h1>
+    <p class="lede"><span lang="it">Studente di Informatica a Bologna. Mi piace costruire cose per il web, fare musica e viaggiare per incontrare persone con storie diverse dalla mia.</span><span lang="en">Computer Science student in Bologna. I like building things for the web, making music, and travelling to meet people whose stories differ from mine.</span></p>
+    <div class="btn-row"><a class="btn" href="storia.html"><span lang="it">Leggi la mia storia</span><span lang="en">Read my story</span></a><a class="btn btn--ghost" href="contatti.html"><span lang="it">Scrivimi</span><span lang="en">Get in touch</span></a></div>
+  </div>
+  <figure class="hero__photo"><img src="img/tenerife-teide.jpg" alt="Inderdeep sulle rocce del Teide, a Tenerife" width="1050" height="1400"><figcaption><span lang="it">Il Teide, Tenerife</span><span lang="en">Mount Teide, Tenerife</span></figcaption></figure>
+</section>
+
+<dl class="facts">
+  <div><dt><span lang="it">Studio</span><span lang="en">Studying</span></dt><dd><span lang="it">Informatica (L-31)</span><span lang="en">Computer Science (L-31)</span></dd></div>
+  <div><dt><span lang="it">Università</span><span lang="en">University</span></dt><dd>Alma Mater, Bologna</dd></div>
+  <div><dt><span lang="it">Vivo a</span><span lang="en">Based in</span></dt><dd><span lang="it">Bologna, da oltre 10 anni</span><span lang="en">Bologna, for over 10 years</span></dd></div>
+</dl>
+
+<section class="section two-col">
+  <div>
+    <h2><span lang="it">Chi sono</span><span lang="en">About me</span></h2>
+    <p><span lang="it">Sono una persona umile e credo che la felicità degli altri sia anche la mia. Mi piace pensare fuori dagli schemi, essere creativo e tenere sempre la curiosità accesa.</span><span lang="en">I am a humble person and I believe other people's happiness is also mine. I like to think outside the box, stay creative, and keep my curiosity switched on.</span></p>
+    <p><span lang="it">Questo sito è il mio diario: raccoglie quello che ho fatto finora e si aggiorna man mano che vado avanti.</span><span lang="en">This site is my diary: it collects what I have done so far and grows as I go.</span></p>
+  </div>
+  <ul class="passions">
+    <li><span class="icon"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><strong><span lang="it">Musica</span><span lang="en">Music</span></strong><p><span lang="it">Cantare e sperimentare con la produzione audio.</span><span lang="en">Singing and experimenting with audio production.</span></p></li>
+    <li><span class="icon"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span><strong><span lang="it">Scrittura</span><span lang="en">Writing</span></strong><p><span lang="it">Raccontare storie e idee.</span><span lang="en">Telling stories and ideas.</span></p></li>
+    <li><span class="icon"><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><strong>Web development</strong><p><span lang="it">Dare forma ai progetti con HTML, CSS e JavaScript.</span><span lang="en">Shaping projects with HTML, CSS and JavaScript.</span></p></li>
+    <li><span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></span><strong><span lang="it">Viaggi</span><span lang="en">Travel</span></strong><p><span lang="it">Conoscere persone di origini diverse.</span><span lang="en">Meeting people from different backgrounds.</span></p></li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2><span lang="it">Da dove iniziare</span><span lang="en">Where to start</span></h2>
+  <ul class="signposts">
+    <li><a href="storia.html"><strong><span lang="it">La mia storia</span><span lang="en">My story</span></strong><span><span lang="it">Viaggi, Erasmus+ e volontariato</span><span lang="en">Travel, Erasmus+ and volunteering</span></span></a></li>
+    <li><a href="universita.html"><strong><span lang="it">Università</span><span lang="en">University</span></strong><span><span lang="it">Esami superati, CFU e voti</span><span lang="en">Passed exams, credits and grades</span></span></a></li>
+    <li><a href="progetti.html"><strong><span lang="it">Progetti</span><span lang="en">Projects</span></strong><span><span lang="it">Cosa sto costruendo</span><span lang="en">What I am building</span></span></a></li>
+    <li><a href="contatti.html"><strong><span lang="it">Contatti</span><span lang="en">Contact</span></strong><span><span lang="it">Email e Instagram</span><span lang="en">Email and Instagram</span></span></a></li>
+  </ul>
+</section>
+
+</main>
+<footer class="site-foot"><p>© 2026 Inderdeep Singh</p><p><span lang="it">Studente di Informatica, Università di Bologna</span><span lang="en">Computer Science student, University of Bologna</span></p></footer>
+<script src="js/main.js"></script>
 </body>
 </html>
